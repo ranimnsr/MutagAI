@@ -1,0 +1,6 @@
+# Données téléchargées (re-téléchargeables) et checkpoints
+data/raw/
+results/models/*.pt
+__pycache__/
+.ipynb_checkpoints/
+.venv/

@@ -1,0 +1,36 @@
+{
+  "dataset": "Mutagenicity-connected",
+  "shape": [
+    4040,
+    26
+  ],
+  "columns": [
+    "n_nodes",
+    "n_edges",
+    "density",
+    "deg_mean",
+    "deg_max",
+    "deg_std",
+    "clustering_mean",
+    "n_triangles",
+    "n_components",
+    "cyclomatic",
+    "diameter_lcc",
+    "avg_path_lcc",
+    "n_C",
+    "n_O",
+    "n_Cl",
+    "n_H",
+    "n_N",
+    "n_F",
+    "n_Br",
+    "n_S",
+    "n_P",
+    "n_I",
+    "n_Na",
+    "n_K",
+    "n_Li",
+    "n_Ca"
+  ],
+  "compute_time_s": 27.83012009994127
+}
